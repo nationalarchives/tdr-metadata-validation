@@ -14,7 +14,7 @@ object Dependencies {
   lazy val pekkoConnectors = "org.apache.pekko" %% "pekko-connectors-csv" % pekkoVersion
   lazy val pekkoStream = "org.apache.pekko" %% "pekko-stream" % pekkoVersion
   lazy val pekkoTestKit = "org.apache.pekko" %% "pekko-testkit" % pekkoVersion
-  lazy val catsEffect = "org.typelevel" %% "cats-effect" % "3.7.1"
+  lazy val catsEffect = "org.typelevel" %% "cats-effect" % "3.7.2"
   lazy val nscalaTime = "com.github.nscala-time" %% "nscala-time" % "3.2.0"
   lazy val circeCore = "io.circe" %% "circe-core" % circeVersion
   val circeGeneric = "io.circe" %% "circe-generic" % circeVersion
